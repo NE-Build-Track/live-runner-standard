@@ -57,6 +57,7 @@ def test_every_defined_key_is_read() -> None:
                 "path": "/v1/live/start",
                 "method": "PUT",
                 "stop": "/v1/live/stop",
+                "keepalive": "/health",
                 "channels": {"in": ["source"], "out": ["renditions-*", "events"]},
                 "idle_timeout_s": 30,
                 "drain_timeout_s": 10,
@@ -66,6 +67,7 @@ def test_every_defined_key_is_read() -> None:
     envelope = parsed(raw)
     session = envelope.endpoints["session"]
     assert (session.path, session.method, session.stop) == ("/v1/live/start", "PUT", "/v1/live/stop")
+    assert session.keepalive == "/health"
     assert session.channels is not None and session.channels.outputs == ("renditions-*", "events")
     assert (session.idle_timeout_s, session.drain_timeout_s) == (30, 10)
     assert envelope.runner_id == "r1"

@@ -153,6 +153,7 @@ profile = "zio.live-transcode.v1"
 path = "/v1/live/start"
 method = "post"
 stop = "/v1/live/stop"
+keepalive = "/health"
 channels = {{ in = ["source"], out = ["renditions-*", "events"] }}
 idle_timeout_s = 30
 drain_timeout_s = 10
@@ -183,6 +184,7 @@ low_latency = true
         "path": "/v1/live/start",
         "method": "POST",
         "stop": "/v1/live/stop",
+        "keepalive": "/health",
         "channels": {"in": ["source"], "out": ["renditions-*", "events"]},
         "idle_timeout_s": 30,
         "drain_timeout_s": 10,

@@ -49,7 +49,7 @@ ROUTE_ID = re.compile(r"^[A-Za-z0-9_-]{1,128}$")
 IMAGE = re.compile(r"^(?:[^@\s]+@)?sha256:[0-9a-f]{64}$")
 PRICE_UNITS = ("hour", "fixed")
 METHODS = ("GET", "POST", "PUT", "PATCH", "DELETE")
-SESSION_KEYS = ("stop", "channels", "idle_timeout_s", "drain_timeout_s")
+SESSION_KEYS = ("stop", "keepalive", "channels", "idle_timeout_s", "drain_timeout_s")
 
 _KEYS: Mapping[str, tuple[str, ...]] = {
     "runner": ("id", "app", "mode", "capacity", "url", "health_url", "version", "admission"),
@@ -414,7 +414,8 @@ def _endpoints(value: Any, mode: Mode | None, r: _Reader) -> tuple[Endpoint, ...
             r.fail(f"{where} profile", "must be a registry ID, <namespace>.<name>.v<major>")
         path = r.string(item, "path", where, required=False)
         stop = r.string(item, "stop", where, required=False)
-        for key, given in (("path", path), ("stop", stop)):
+        keepalive = r.string(item, "keepalive", where, required=False)
+        for key, given in (("path", path), ("stop", stop), ("keepalive", keepalive)):
             if given is not None and not given.startswith("/"):
                 r.fail(f"{where} {key}", "must start with /")
         method = r.string(item, "method", where, required=False)
@@ -441,6 +442,7 @@ def _endpoints(value: Any, mode: Mode | None, r: _Reader) -> tuple[Endpoint, ...
                     path=path,
                     method=None if method is None else method.upper(),
                     stop=stop,
+                    keepalive=keepalive,
                     channels=channels,
                     idle_timeout_s=idle,
                     drain_timeout_s=drain,
@@ -494,7 +496,7 @@ def build_envelope(manifest: Manifest) -> dict[str, Any]:
     endpoints: dict[str, Any] = {}
     for e in manifest.endpoints:
         item: dict[str, Any] = {"profile": e.profile}
-        for key in ("path", "method", "stop"):
+        for key in ("path", "method", "stop", "keepalive"):
             if getattr(e, key) is not None:
                 item[key] = getattr(e, key)
         if e.channels is not None:

@@ -69,7 +69,7 @@ identity of a deployment is `deployment_revision`.
 | `deployment_revision` | Yes | `sha256:` and 64 lowercase hex digits, made by the recipe below; approvals key on it |
 | `endpoints.{name}.profile` | Yes, one or more | The wire profile this endpoint speaks, as a registry ID |
 | `endpoints.{name}.path`, `.method` | No | Only where they differ from the entry's defaults |
-| `endpoints.{name}` session keys | Persistent runners | `stop`, `channels`, `idle_timeout_s`, `drain_timeout_s` |
+| `endpoints.{name}` session keys | Persistent runners | `stop`, `channels`, `idle_timeout_s`, `drain_timeout_s`; optionally `keepalive` (see "Sessions and live media") |
 | `model` | When the runner serves a model | `name`: what requests send. `source`: where it comes from, as `<origin>:<id>` (`hf:Qwen/Qwen3.8-27B-AWQ`, `fal:ideogram/v4`, `vendor:<vendor>/<model>`). `revision`: immutable, wherever the source has one |
 | `runner_id` | No | The node's runner ID, when the node doesn't report it |
 | `runtime` | No | `name`, `image` digest, `versions`, `encoder`: true values, or absent |
@@ -456,6 +456,13 @@ Rules for sessions:
 - **An idle timeout is required** before a persistent runner is `candidate`, so another caller's silent
   source can't hold the only slot.
 - **`Capacity` counts sessions,** and a runner refuses one it can't serve with a `busy` error.
+- **`keepalive` is optional.** Livepeer Node releases a persistent session 30 s after the last request
+  through its session proxy ends (v1.0.9 and later). An open WebSocket or SSE request counts; Trickle
+  channels, WebRTC media and payments don't. A runner whose sessions carry no open request through the
+  proxy may name a GET path with no side effects, such as `/health`, that a gateway requests through the
+  session (for example every 20 s) to keep it alive. Its answer doesn't matter to the node; the node's own
+  `404` means the session is gone. A runner without the key stays eligible; a gateway that doesn't read
+  it ignores it. It may become required for such sessions once gateways depend on it.
 - **A gateway that can't carry the channels skips the profile;** one that speaks HTTP but not Trickle
   doesn't list a Trickle profile.
 

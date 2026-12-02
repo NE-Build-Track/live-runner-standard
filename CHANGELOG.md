@@ -3,6 +3,17 @@
 The standard's changes, newest first. Registry releases are git tags named by date
 (`2026.11.1`, `2026.11.2`…) and list their entries in the release notes.
 
+## Unreleased
+
+### Session keepalive
+
+- SPEC.md, "Sessions and live media": a persistent endpoint may name an optional `keepalive`, a GET
+  path with no side effects that a gateway requests through the session to keep it alive. Livepeer Node
+  v1.0.9 and later release a session 30 s after the last proxied request, and Trickle channels, WebRTC
+  media and payments don't count. The key is optional: a runner without it stays eligible, and a
+  gateway that doesn't read it ignores it.
+- The envelope schema, `Endpoint.keepalive` and the manifest's `[[endpoints]] keepalive` carry it.
+
 ## 2026.11.3 and v0.3.0, 7 November 2026
 
 From BlueClaw's first `conform` run: stock vLLM 0.32.0 serving Qwen3.8-27B with a reasoning parser,

@@ -286,7 +286,7 @@ Every key:
 | `[model] name`, `source`, `revision` | When it serves a model | envelope `model` | `source` is `<origin>:<id>`; `revision` immutable, where the source has one |
 | `[[endpoints]] name`, `profile` | One or more | envelope `endpoints` | `name` is the operationId in the profile's entry |
 | `[[endpoints]] path`, `method` | No | the endpoint | Only where they differ from the entry's defaults |
-| `[[endpoints]] stop`, `channels = { in = […], out = […] }`, `idle_timeout_s`, `drain_timeout_s` | Persistent runners | the endpoint | Session keys; refused on a single-shot runner |
+| `[[endpoints]] stop`, `keepalive`, `channels = { in = […], out = […] }`, `idle_timeout_s`, `drain_timeout_s` | Persistent runners | the endpoint | Session keys; refused on a single-shot runner. `keepalive` is optional: a GET path with no side effects for a gateway's keepalive |
 | `[limits]` | No | envelope `limits` | Name = number, only limits the runner enforces |
 | `[revision] images` | Yes, one or more | the revision | Every image, pinned as `name@sha256:<64 hex>` |
 | `[revision] settings` | No | the revision | The settings that change behavior. Floats warn: other languages print them differently |
@@ -344,7 +344,7 @@ if not result.success and result.error and result.error.retry is Retry.ELSEWHERE
 |---|---|
 | `parse_envelope(raw) -> Envelope \| Ineligible` | Reads a `Metadata` string. Checks the size of the raw string (1,024 bytes of UTF-8), one JSON object with no duplicate keys, `runner_contract: 1`, and the schema. Ignores unknown keys and never raises |
 | `Envelope` | `deployment_revision`, `endpoints` (name to `Endpoint`), `model`, `runner_id`, `runtime`, `limits`, `admission`, `capacity_group`, `attributes`, `reasoning` (`Reasoning.ON`, `Reasoning.OFF`, or None when undeclared), `size`, and `profiles` |
-| `Endpoint` | `name`, `profile`, `path`, `method`, and the session keys `stop`, `channels`, `idle_timeout_s`, `drain_timeout_s` |
+| `Endpoint` | `name`, `profile`, `path`, `method`, and the session keys `stop`, `keepalive`, `channels`, `idle_timeout_s`, `drain_timeout_s` |
 | `Ineligible` | `reason` (an `IneligibleReason`: `no_metadata`, `too_large`, `not_json`, `not_v1`, `unknown_version`, `invalid`) and `detail`, which quotes only the schema, never the runner's values |
 | `Admission` | `candidate` or `private`; `Admission.read` makes any other value `private` |
 | `envelope_problems(value) -> list[str]` | Every schema problem, one line each |

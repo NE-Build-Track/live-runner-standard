@@ -155,6 +155,11 @@
           "type": "string",
           "pattern": "^/"
         },
+        "keepalive": {
+          "description": "Optional, persistent runners: a GET path with no side effects that a gateway may request through the session to keep it alive while nothing else is in flight",
+          "type": "string",
+          "pattern": "^/"
+        },
         "channels": {
           "description": "Persistent runners: the channel names in and out",
           "type": "object",
