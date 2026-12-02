@@ -97,6 +97,7 @@ class Endpoint:
     path: str | None = None
     method: str | None = None
     stop: str | None = None
+    keepalive: str | None = None
     channels: Channels | None = None
     idle_timeout_s: int | None = None
     drain_timeout_s: int | None = None
@@ -249,6 +250,7 @@ def _build(doc: dict[str, Any], size: int) -> Envelope:
             path=item.get("path"),
             method=item.get("method"),
             stop=item.get("stop"),
+            keepalive=item.get("keepalive"),
             channels=None
             if channels is None
             else Channels(tuple(channels.get("in", ())), tuple(channels.get("out", ()))),
