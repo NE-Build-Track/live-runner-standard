@@ -36,6 +36,15 @@
         "@eliteprox"
       ]
     },
+    "fal.birefnet.v2": {
+      "aliases": [],
+      "path": "registry/fal/birefnet.v2.json",
+      "sha256": "3610bfe261d400294e0fe678a12297d9f6a5ca7d65d7945e5c639ee9913c0d02",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.blackforestlabs-flux-3-extend-video.v1": {
       "aliases": [],
       "path": "registry/fal/blackforestlabs-flux-3-extend-video.v1.json",
@@ -90,6 +99,15 @@
         "@eliteprox"
       ]
     },
+    "fal.blackforestlabs-flux-video-upscale.v2": {
+      "aliases": [],
+      "path": "registry/fal/blackforestlabs-flux-video-upscale.v2.json",
+      "sha256": "fa8d97f6861340a9409d615003f5725479fb7d962f99dc6ce6302bf5745857af",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.bytedance-omnihuman-v1-5.v1": {
       "aliases": [],
       "path": "registry/fal/bytedance-omnihuman-v1-5.v1.json",
@@ -108,10 +126,28 @@
         "@eliteprox"
       ]
     },
+    "fal.bytedance-seedance-2-0-image-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/bytedance-seedance-2-0-image-to-video.v2.json",
+      "sha256": "eb0c610680979a573364ee9839dad709767f7635d7aa44fa77fe815525f0db59",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.bytedance-seedance-2-0-reference-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/bytedance-seedance-2-0-reference-to-video.v1.json",
       "sha256": "755b8332149582ea063eff413086d78dbfc2c2962cee250a29a82c9e91c575a6",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.bytedance-seedance-2-0-reference-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/bytedance-seedance-2-0-reference-to-video.v2.json",
+      "sha256": "5752cf5cbd4380d599dfec92298f8caee77d9918b2a7ee4db6a914e70a609e76",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -126,10 +162,28 @@
         "@eliteprox"
       ]
     },
+    "fal.bytedance-seedance-2-0-text-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/bytedance-seedance-2-0-text-to-video.v2.json",
+      "sha256": "688b9c6c2659d39369c279def8be523a3ebfa9e723551103c33959c00809d2f4",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.bytedance-seedance-2-5-image-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/bytedance-seedance-2-5-image-to-video.v1.json",
       "sha256": "278a12b9d02e9e079354ac7195a06f7483cb23b0ce24aedfb174151dff8524b9",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.bytedance-seedance-2-5-image-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/bytedance-seedance-2-5-image-to-video.v2.json",
+      "sha256": "11bd17ba93a40e0698e1175fe05fbbc704ab949f0bcf65f8049d0ca81dee3926",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -144,10 +198,28 @@
         "@eliteprox"
       ]
     },
+    "fal.bytedance-seedance-2-5-reference-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/bytedance-seedance-2-5-reference-to-video.v2.json",
+      "sha256": "5ad1e19de43e44a8da778879f322c36a398181a797262ab72b0f8a44f739714d",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.bytedance-seedance-2-5-text-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/bytedance-seedance-2-5-text-to-video.v1.json",
       "sha256": "71906833b37146f608441cca47df10f74d8017ad525c11149831ac965df729fa",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.bytedance-seedance-2-5-text-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/bytedance-seedance-2-5-text-to-video.v2.json",
+      "sha256": "64cb07bdedd68b7d1bd822487e10412a5d78d19d25a8f5a6a5cda3003c19e212",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -175,6 +247,15 @@
       "aliases": [],
       "path": "registry/fal/ffmpeg-api-compose.v1.json",
       "sha256": "35be57e82693ee82b7e5b20bbe939cf9648a218147698d7bcc6b29b40d1752b5",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.ffmpeg-api-compose.v2": {
+      "aliases": [],
+      "path": "registry/fal/ffmpeg-api-compose.v2.json",
+      "sha256": "b08d5962fea9e2e32309985cd9eced469a351123d99287afe2beee03883c699e",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -216,6 +297,15 @@
         "@eliteprox"
       ]
     },
+    "fal.ffmpeg-api-merge-audio-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/ffmpeg-api-merge-audio-video.v2.json",
+      "sha256": "31496f52c8679d92f72c2e75b42ddb2d43f18f917fabb2056e2f8dc584f0c7c1",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.ffmpeg-api-merge-videos.v1": {
       "aliases": [],
       "path": "registry/fal/ffmpeg-api-merge-videos.v1.json",
@@ -252,6 +342,15 @@
         "@eliteprox"
       ]
     },
+    "fal.flux-2-pro.v2": {
+      "aliases": [],
+      "path": "registry/fal/flux-2-pro.v2.json",
+      "sha256": "f2cd8780490d4cc4f57189a6bcf77572e5f85c7af21188230cfc7102b0a655fb",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.flux-pro-v1-erase.v1": {
       "aliases": [],
       "path": "registry/fal/flux-pro-v1-erase.v1.json",
@@ -265,6 +364,15 @@
       "aliases": [],
       "path": "registry/fal/flux-pro-v1-fill.v1.json",
       "sha256": "f81865925a2538b8068ff8a24facc5def1618f59f2f1fe1a37591270b498f43a",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.flux-pro-v1-fill.v2": {
+      "aliases": [],
+      "path": "registry/fal/flux-pro-v1-fill.v2.json",
+      "sha256": "b679695a59131895bd41d102bccddfba540589056691d567a808976b753beace",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -306,6 +414,15 @@
         "@eliteprox"
       ]
     },
+    "fal.kling-video-o3-standard-reference-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/kling-video-o3-standard-reference-to-video.v2.json",
+      "sha256": "3b2a388fc3078b8aecba23e0cecacd689563f42fa77545d3189b64523b895fb9",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.kling-video-v3-pro-image-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/kling-video-v3-pro-image-to-video.v1.json",
@@ -315,10 +432,28 @@
         "@eliteprox"
       ]
     },
+    "fal.kling-video-v3-pro-image-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/kling-video-v3-pro-image-to-video.v2.json",
+      "sha256": "db01e0b2cbb892b9b49e28bc32434c2776ffedf3ad7204813bac47dcc57ab0a8",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.kling-video-v3-pro-text-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/kling-video-v3-pro-text-to-video.v1.json",
       "sha256": "fad634258f8c41556af9e15e4e95ea8c52a99d9dafa3a20658b1b18222d81885",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.kling-video-v3-pro-text-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/kling-video-v3-pro-text-to-video.v2.json",
+      "sha256": "570848d7af14f963689804f1fc09cd206404281df5a39de70b3c456a3472b8ec",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -405,6 +540,15 @@
         "@eliteprox"
       ]
     },
+    "fal.luma-agent-ray-v3-2-video-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/luma-agent-ray-v3-2-video-to-video.v2.json",
+      "sha256": "19102cdd494e7b3975edd13dc50f5249d66b18bf8ae4593aa91f92690cbc73a8",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.marlin.v1": {
       "aliases": [],
       "path": "registry/fal/marlin.v1.json",
@@ -423,10 +567,28 @@
         "@eliteprox"
       ]
     },
+    "fal.meshy-v7-image-to-3d.v2": {
+      "aliases": [],
+      "path": "registry/fal/meshy-v7-image-to-3d.v2.json",
+      "sha256": "e3fc2a25ef3acaaab2a735f491368f8d4597a63b4a0b3560447efe2315bc8897",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.minimax-h3-max-image-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/minimax-h3-max-image-to-video.v1.json",
       "sha256": "a17248c28c1d88988efcfe40d48f4a085ec7a571fcb81e9a5590cc79e172faa8",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.minimax-h3-max-image-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/minimax-h3-max-image-to-video.v2.json",
+      "sha256": "76fccfd280026034824bbbf3d93cbbf081bc1196ce86f3f221f8aa877998e6dd",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -441,10 +603,28 @@
         "@eliteprox"
       ]
     },
+    "fal.minimax-h3-max-reference-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/minimax-h3-max-reference-to-video.v2.json",
+      "sha256": "662beabe290a57a8d16764cd557e9b627bc94888405d27b7617ffd77428599be",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.minimax-h3-max-text-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/minimax-h3-max-text-to-video.v1.json",
       "sha256": "7d9fd5b227d259cafb8ca086ff7642aa377769eb2f7ceb25ed3625c1d7166fe9",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.minimax-h3-max-text-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/minimax-h3-max-text-to-video.v2.json",
+      "sha256": "a60fe2421c1447a9dce20d4bea1b4a97342ccbb727f908ed6b7d81e0833e10eb",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -463,6 +643,15 @@
       "aliases": [],
       "path": "registry/fal/mirelo-ai-sfx1-6-text-to-audio.v1.json",
       "sha256": "a42f602e934a0824064a5ee1d26773979c6100f8e54d769ff2f45a6253b634d9",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.mirelo-ai-sfx1-6-text-to-audio.v2": {
+      "aliases": [],
+      "path": "registry/fal/mirelo-ai-sfx1-6-text-to-audio.v2.json",
+      "sha256": "9a7ea71a0065d073a57453af26ff65fc58658d1205b6e7b1bde9f3a00a0a23b3",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -495,10 +684,28 @@
         "@eliteprox"
       ]
     },
+    "fal.openai-gpt-image-2-edit.v2": {
+      "aliases": [],
+      "path": "registry/fal/openai-gpt-image-2-edit.v2.json",
+      "sha256": "28f36980a674564e1e431c8de3b870ed92df145e21137f45edffb82268feec56",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.openai-gpt-image-2.v1": {
       "aliases": [],
       "path": "registry/fal/openai-gpt-image-2.v1.json",
       "sha256": "1b6fdb5ed5d259fc7e590c4d22dc0c3c7a76b5d462c1632cdebbad2469b63c38",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.openai-gpt-image-2.v2": {
+      "aliases": [],
+      "path": "registry/fal/openai-gpt-image-2.v2.json",
+      "sha256": "8070870693518e729d36b76b44cda2bb5f3dbb7b6743ccb10da753340c0a58c4",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -639,10 +846,28 @@
         "@eliteprox"
       ]
     },
+    "fal.workflow-utilities-trim-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/workflow-utilities-trim-video.v2.json",
+      "sha256": "19907c4ce38674c430b5542cef585cf346155f6441eb73b623ad5fc8330af7d7",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.xai-grok-imagine-image-v2-0-edit.v1": {
       "aliases": [],
       "path": "registry/fal/xai-grok-imagine-image-v2-0-edit.v1.json",
       "sha256": "e4fe683a4160cfb3bc4b33ebe0b3659dae69e5542ae8e627c31fa98311ae60dd",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.xai-grok-imagine-image-v2-0-edit.v2": {
+      "aliases": [],
+      "path": "registry/fal/xai-grok-imagine-image-v2-0-edit.v2.json",
+      "sha256": "b9f2e8e5d6f9181361f5771c4b8164b630e983853caf9eec9f7182368ad481ff",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -657,10 +882,28 @@
         "@eliteprox"
       ]
     },
+    "fal.xai-grok-imagine-image-v2-0-text-to-image.v2": {
+      "aliases": [],
+      "path": "registry/fal/xai-grok-imagine-image-v2-0-text-to-image.v2.json",
+      "sha256": "908c2ef7cf4c8d1d27e59df4ea3c79b4445840b89d3d110188ffe0b7493e090e",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.xai-grok-imagine-video-v1-5-image-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/xai-grok-imagine-video-v1-5-image-to-video.v1.json",
       "sha256": "0ccdce2d5d941a327eaaa3257237b13c07d8c72ee0db4d6220b34ecb5c92e0ec",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.xai-grok-imagine-video-v1-5-image-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/xai-grok-imagine-video-v1-5-image-to-video.v2.json",
+      "sha256": "bff5e18599a295e85915bc66f26e0f1883f084ee6dc0e6fe398f8c2c833bc21d",
       "status": "active",
       "steward": [
         "@eliteprox"
@@ -675,10 +918,28 @@
         "@eliteprox"
       ]
     },
+    "fal.xai-grok-imagine-video-v1-5-reference-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/xai-grok-imagine-video-v1-5-reference-to-video.v2.json",
+      "sha256": "fa77b119c1ef002f7a9229ee94f57b7786a21337b522f003c47978c29708e634",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
     "fal.xai-grok-imagine-video-v1-5-text-to-video.v1": {
       "aliases": [],
       "path": "registry/fal/xai-grok-imagine-video-v1-5-text-to-video.v1.json",
       "sha256": "0115a3fd8bae38c000941572bf912f6c2e51fd838cdc96802ece70adb96cfd53",
+      "status": "active",
+      "steward": [
+        "@eliteprox"
+      ]
+    },
+    "fal.xai-grok-imagine-video-v1-5-text-to-video.v2": {
+      "aliases": [],
+      "path": "registry/fal/xai-grok-imagine-video-v1-5-text-to-video.v2.json",
+      "sha256": "1f5db6b4a0e973740dace4055c780d3d44729d1e122f860db5aa6a40292cd85e",
       "status": "active",
       "steward": [
         "@eliteprox"
